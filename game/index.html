@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Vale — an open world on foot and by wind-cart</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="hud" class="hidden">
+    <div id="hud-top">
+      <div id="quest-box">
+        <div id="quest-title">Relight the Great Lantern</div>
+        <div id="quest-line">Gather the 5 sunshards, then return to the Lantern Shrine.</div>
+        <div id="shard-row"></div>
+      </div>
+      <div id="hud-right">
+        <div id="clock">Day 1 · Morning</div>
+        <div id="timer">00:00</div>
+      </div>
+    </div>
+    <div id="hud-bottom">
+      <div id="stamina-wrap"><div id="stamina-bar"></div><span>STAMINA</span></div>
+      <div id="speed-line">On foot</div>
+      <div id="hint-line">WASD move · Shift run · E mount / use · M map · click map to set a beacon</div>
+    </div>
+    <canvas id="minimap" width="220" height="165"></canvas>
+    <div id="toast"></div>
+  </div>
+  <div id="map-overlay" class="hidden">
+    <canvas id="bigmap" width="880" height="640"></canvas>
+    <div id="map-caption">Lantern Vale — click to set a beacon, M or Esc to close</div>
+  </div>
+  <div id="title-screen">
+    <h1>Lantern Vale</h1>
+    <p class="tagline">An open valley to cross on foot — or by wind-cart.</p>
+    <p class="brief">Five sunshards sleep at the valley's landmarks. Gather them all,
+    then carry them back to the Lantern Shrine and relight the Great Lantern
+    before the light fades. Roads, rivers, forests and the old cart-road are yours
+    to choose between; the wind-cart at the Old Mill is faster, but it cannot
+    cross the river except by the Old Bridge.</p>
+    <button id="start-button">Set out on the road</button>
+    <p class="controls">WASD / arrows — walk &nbsp;·&nbsp; Shift — run &nbsp;·&nbsp; E — mount cart / use &nbsp;·&nbsp; M — map &nbsp;·&nbsp; click the map — set a beacon</p>
+  </div>
+  <div id="win-screen" class="hidden">
+    <h1>The Great Lantern burns again</h1>
+    <p id="win-line"></p>
+    <button id="again-button">Walk the vale again</button>
+  </div>
+</div>
+
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
